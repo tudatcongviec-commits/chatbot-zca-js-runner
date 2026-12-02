@@ -25,6 +25,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/tudatcongviec-commits/chatbot-zca-js-runner:2.47.7
+          tags: ghcr.io/tudatcongviec-commits/chatbot-zca-js-runner:2.49.9
           labels: |
             org.opencontainers.image.source=https://github.com/tudatcongviec-commits/chatbot-zca-js-runner
